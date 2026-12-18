@@ -4,8 +4,12 @@ import java.util.Scanner;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Ввод номера задания : ");
-        int Lesson = sc.nextInt();
+        //Scanner sc = new Scanner(System.in);
+        System.out.println("Домашнее задание 4: ");
+        //int Lesson = sc.nextInt();
+        ArraysHW4 hw = new ArraysHW4();
+        hw.task1();
+        hw.task2();
+        hw.task3();
     }
 }
